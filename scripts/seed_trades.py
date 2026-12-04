@@ -16,7 +16,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
 
 from fastavro import schemaless_writer
 
@@ -66,7 +67,7 @@ def main():
     )
     args = parser.parse_args()
 
-    project_root = Path.cwd()
+    project_root = PROJECT_ROOT
     config = load_config(project_root)
     bootstrap_servers = os.getenv("KAFKA_BOOTSTRAP_SERVERS")
     if not bootstrap_servers:

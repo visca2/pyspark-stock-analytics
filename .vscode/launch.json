@@ -10,7 +10,7 @@
       "cwd": "${workspaceFolder}"
     },
     {
-      "name": "Debug Consumer",
+      "name": "Debug OHLC Job",
       "type": "debugpy",
       "request": "launch",
       "program": "${workspaceFolder}\\spark_streaming\\main.py",
@@ -31,7 +31,7 @@
       "name": "Producer/Consumer",
       "configurations": [
         "Debug Producer",
-        "Debug Consumer",
+        "Debug OHLC Job",
         "Debug Indicators Consumer"
       ],
       "stopAll": true

@@ -11,10 +11,12 @@ from kafka_producer.utils.config_helper import (
     parse_trade_kafka_schema,
 )
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
 
 def main():
     """Entry point."""
-    project_root = Path.cwd()
+    project_root = PROJECT_ROOT
 
     # Load configuration and set environment variables
     config = load_config(project_root)

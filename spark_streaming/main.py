@@ -9,10 +9,12 @@ from streaming.read_stream import read_stream
 from streaming.write_ohlc_stream import write_ohlc_stream
 from utils.config_helper import load_config, parse_trade_kafka_schema_json
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
 
 def main():
     """Entry point."""
-    project_root = Path.cwd()
+    project_root = PROJECT_ROOT
 
     # Load configuration and set environment variables
     config = load_config(project_root)
